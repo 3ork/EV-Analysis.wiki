@@ -1,6 +1,6 @@
 Welcome to the EV-Analysis wiki!
 
-The results of the queries added to the main branch along with diagrams will be added here.
+The results of the queries added to the main branch along with graphs representing the data found will be added here.
 
 Range Query Result:
 
@@ -17,3 +17,11 @@ Brands Ranked Query Result:
 ![image](https://github.com/3ork/EV-Analysis/assets/88731399/55a41dd7-f15c-4127-9150-93505ec1d8c9)
 
 Postal Codes Query Result: 
+
+![image](https://github.com/3ork/EV-Analysis/assets/88731399/41b970de-5427-4605-9516-1496ebab37b3)
+![image](https://github.com/3ork/EV-Analysis/assets/88731399/3b516f55-9150-4cde-8637-c6f27a9c07ab)
+
+Hyrbid Pricing Query Result:
+
+![image](https://github.com/3ork/EV-Analysis/assets/88731399/05622e76-758a-47ac-a224-a3c6fd4e9cc5)
+
