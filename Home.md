@@ -5,6 +5,7 @@ The results of the queries added to the main branch along with graphs representi
 Range Query Result:
 
 ![image](https://github.com/3ork/EV-Analysis/assets/88731399/a5aeb085-346a-4d02-8354-311aab7d021a)
+
 ![image](https://github.com/3ork/EV-Analysis/assets/88731399/ba4ff903-d79f-4404-bef3-c35c8dea5a64)
 
 Tax Benefit Query Result:
